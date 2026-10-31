@@ -1,14 +1,37 @@
-### Aloha, I'm [bastii717](https://bastii717.dev) 👋
+<a href="https://bastii717.dev"><img src="img/header.svg" width="100%" alt="sebastian@b717:~$ whoami — Sebastian Heise, Teamlead Security Operation Center @ Bechtle Cyber Defense Center — [soc] [lead] [ir] [dfir] [mgmt] [cti]"></a>
 
-[![Website](https://img.shields.io/website?label=bastii717.dev&style=for-the-badge&url=https%3A%2F%2Fbastii717.dev)](https://b717.dev)
+Blue team by day. Blue team by night too — the SOC runs 24/7.
 
+### `// what_i_do`
 
-## 🌐 Socials:
+SOC · incident response · digital forensics · threat intel — and leading the team that does it. This is where the code lives; the long version is on [`bastii717.dev`](https://bastii717.dev).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://go.b717.dev/linkedin) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://go.b717.dev/twitter) 
+### `// side_projects`
+
+▸ [`shadow-it-solutions.com`](https://www.shadow-it-solutions.com/) — Enterprise-grade infrastructure. Authorized personnel only. IT department: not informed.  
+▸ [`phishermansfriends.com`](https://www.phishermansfriends.com/) — Today's freshest catch, safely quarantined — back before your admin notices.  
+▸ [`pwneytelecom.com`](https://pwneytelecom.com/) — Just a bunch of tools: SearXNG, CyberChef, Web-Check & friends. Self-hosted, obviously.  
+▸ [`alibi.email`](https://mail.alibi.email/) — Self-hosted mail with a name your lawyer would advise against. Everyone deserves an alibi.
+
+### `// stack`
+
+```console
+$ cat ~/.stack
+go · python · typescript · shell · c/c++ · yaml, so much yaml
+docker · nginx · postgresql · mariadb · redis · elastic · terraform · cloudflare
+debian · ubuntu · rockylinux · raspberry-pi · a soldering iron, occasionally
+
+$ uptime
+ up since 2022-02-01
+```
+
+### `// links`
+
+▸ [`bastii717.dev`](https://bastii717.dev) — who I am, in long form  
+▸ [`b717.dev`](https://b717.dev) — every link that matters, on one page  
+▸ [`contact.b717.dev`](https://contact.b717.dev/) — say hi via the contact form  
+▸ [`linkedin`](https://go.b717.dev/linkedin) · [`twitter`](https://go.b717.dev/twitter) · [`mastodon`](https://infosec.exchange/@bastii717)
 
 ---
 
-# 💻 Tech Stack:
-
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=Codeberg&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+<sub><code>// no cookies, no trackers, no stats widgets. just a README.</code></sub>
